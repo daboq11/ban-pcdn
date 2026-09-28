@@ -27,7 +27,6 @@
 ||*.mcdn.bilivideo.cn^
 ||*.edge.mountaintoys.cn^
 ||cn-*.bilivideo.com^
-||stun*.chat.bilibili.com^ 
 # China PCDN 域名列表
 # 斗鱼
 ||stun.douyucdn.cn^

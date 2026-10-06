@@ -80,9 +80,6 @@
 ||iwan-s.video.qq.com
 ||gdt.qq.com
 ||cm.l.qq.com
-# 腾讯qq
-||dldir.qq.com
-||dldir6.qq.com
 # 抖音/字节
 ||hypercachenode.com^
 ||pull-hs-f5-hot.flive.douyincdn.com

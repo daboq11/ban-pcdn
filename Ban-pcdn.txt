@@ -106,7 +106,14 @@
 ||kuiniuca.com^
 ||onethingpcs.com^
 ||jomodns.cn^
-# 屏蔽电信xx 此applecsb.crm.189.cn^ 域名如果常见，投诉运营商。
+# 屏蔽电信xx 此applecsb.crm.189.cn^ 电信crm营销域名如果常见，投诉运营商。
 ||applecsb.crm.189.cn^
 ||182.43.124.6^
 ||shfzzx.cn^
+||dm.wo.com.cn^
+||a.fxltsbl.com^
+||b.fxltsbl.com^
+||fxltsbl.com^
+||zzhc.vnet.cn^
+||typdm.tydevice.com^
+||tydevice.com^

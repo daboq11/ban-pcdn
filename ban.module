@@ -1,0 +1,125 @@
+#!name=Ban-PCDN &
+#!desc=拦截 PCDN
+#!category=拦截增强
+#!author=abc
+
+[Rule]
+# === 白名单（必须放在最前面，避免被后面的 REJECT 规则误杀） ===
+DOMAIN-SUFFIX,ci.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,edith.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,miniprogram.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,pages.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,picasso-static.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,rec.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,so.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,live-room.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,dns.weixin.qq.com.cn,DIRECT
+
+# === 垃圾 / DNS / 通用埋点 ===
+IP-CIDR,114.114.114.114/32,REJECT,no-resolve
+IP-CIDR,114.114.115.115/32,REJECT,no-resolve
+DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net.lan,REJECT
+DOMAIN-SUFFIX,adx.ads.heytapmobi.com.lan,REJECT
+DOMAIN-SUFFIX,api.tongjiniao.com,REJECT
+DOMAIN-SUFFIX,dreport.meituan.net,REJECT
+DOMAIN-SUFFIX,catdot.dianping.com,REJECT
+DOMAIN-SUFFIX,catfront.dianping.com,REJECT
+DOMAIN-SUFFIX,peisongappmon.meituan.com,REJECT
+DOMAIN-SUFFIX,peisong-collector.meituan.com,REJECT
+DOMAIN-SUFFIX,api-adservices.apple.com,REJECT
+
+# === 红薯 ===
+DOMAIN-SUFFIX,log2.cmpassport.com,REJECT
+DOMAIN-SUFFIX,ad.xiaohongshu.com,REJECT
+DOMAIN-SUFFIX,ads-img-al.xhscdn.com,REJECT
+DOMAIN-SUFFIX,ads-img-qc.xhscdn.com,REJECT
+DOMAIN-SUFFIX,ads-video-al.xhscdn.com,REJECT
+DOMAIN-SUFFIX,ads-video-qc.xhscdn.com,REJECT
+DOMAIN-SUFFIX,ads-vp5.xhscdn.com,REJECT
+DOMAIN-REGEX,^ads-.*\.xhscdn\.com$,REJECT
+DOMAIN-SUFFIX,growth-img.xhscdn.com,REJECT
+DOMAIN-SUFFIX,sns-webpic.xhscdn.com,REJECT
+DOMAIN-SUFFIX,xhslive-video.xhscnd.com,REJECT
+DOMAIN-SUFFIX,xiaohongshu.com,REJECT
+DOMAIN-SUFFIX,redbascket.com,REJECT
+
+# === 破绽 PCDN ===
+DOMAIN-REGEX,.*pcdn.*\.biliapi\.net$,REJECT
+DOMAIN-SUFFIX,mcdn.bilivideo.com,REJECT
+DOMAIN-SUFFIX,mcdn.bilivideo.cn,REJECT
+DOMAIN-SUFFIX,edge.mountaintoys.cn,REJECT
+DOMAIN-REGEX,^cn-.*\.bilivideo\.com$,REJECT
+DOMAIN-SUFFIX,cm.bilibili.com,REJECT
+
+# === 鱼 ===
+DOMAIN-SUFFIX,stun.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,stun1.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,dyp2p-ali.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,dyp2p-hw.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2pchunk-hw.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2pchunk-ws.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2plog.douyucdn.cn,REJECT
+DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn,REJECT
+
+# === 视频 ===
+DOMAIN-REGEX,^pis(?:-[^-]+)?-pcdn\.youku\.com$,REJECT
+DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com,REJECT
+DOMAIN-SUFFIX,stun.hitv.com,REJECT
+DOMAIN-SUFFIX,pcdn.xmcdn.com,REJECT
+DOMAIN-SUFFIX,pcdn.yximgs.com,REJECT
+
+# === 企鹅 ===
+DOMAIN-SUFFIX,p2p.qq.com,REJECT
+DOMAIN-SUFFIX,p2ptun.qq.com,REJECT
+DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com,REJECT
+DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com,REJECT
+DOMAIN-SUFFIX,hcdn.video.qq.com,REJECT
+DOMAIN-SUFFIX,pcdn.video.qq.com,REJECT
+DOMAIN-SUFFIX,vodlive.qq.com,REJECT
+DOMAIN-SUFFIX,iwan-s.video.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,cm.l.qq.com,REJECT
+
+# === 抖 ===
+DOMAIN-SUFFIX,hypercachenode.com,REJECT
+DOMAIN-SUFFIX,pull-hs-f5-hot.flive.douyincdn.com,REJECT
+DOMAIN-SUFFIX,douyinliving.com,REJECT
+DOMAIN-SUFFIX,flive.douyincdn.com,REJECT
+DOMAIN-SUFFIX,pull-flv-l1.douyincdn.com,REJECT
+DOMAIN-SUFFIX,pull-stream.douyinliving.com,REJECT
+DOMAIN-REGEX,^.*-pcdn-.*\.douyincdn\.com$,REJECT
+DOMAIN-REGEX,^.*p2p.*\.douyincdn\.com$,REJECT
+
+# === TCL ===
+DOMAIN-SUFFIX,pis-cnc-pcdn.cp31.ott.cibntv.net,REJECT
+
+# === 第三方 PCDN  ===
+DOMAIN-SUFFIX,ksyungslb.com,REJECT
+DOMAIN-SUFFIX,gjfzpt.cn,REJECT
+DOMAIN-SUFFIX,szbdyd.com,REJECT
+DOMAIN-SUFFIX,bsccdn.net,REJECT
+DOMAIN-SUFFIX,pkoplink.com,REJECT
+DOMAIN-SUFFIX,saxysec.com,REJECT
+DOMAIN-SUFFIX,uhabo.com,REJECT
+DOMAIN-SUFFIX,xycdn.com,REJECT
+DOMAIN-SUFFIX,xinqiucc.com,REJECT
+DOMAIN-SUFFIX,kuiniuca.com,REJECT
+DOMAIN-SUFFIX,onethingpcs.com,REJECT
+DOMAIN-SUFFIX,jomodns.cn,REJECT
+
+# === 某上报 / 其他 ===
+DOMAIN-SUFFIX,applecsb.crm.189.cn,REJECT
+IP-CIDR,182.43.124.6/32,REJECT,no-resolve
+DOMAIN-SUFFIX,shfzzx.cn,REJECT
+DOMAIN-SUFFIX,facebook.com,REJECT
+DOMAIN-SUFFIX,dm.wo.com.cn,REJECT
+DOMAIN-SUFFIX,a.fxltsbl.com,REJECT
+DOMAIN-SUFFIX,b.fxltsbl.com,REJECT
+DOMAIN-SUFFIX,fxltsbl.com,REJECT
+DOMAIN-SUFFIX,zzhc.vnet.cn,REJECT
+DOMAIN-SUFFIX,typdm.tydevice.com,REJECT
+DOMAIN-SUFFIX,tydevice.com,REJECT

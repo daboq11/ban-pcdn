@@ -18,8 +18,8 @@ DOMAIN-SUFFIX,dns.weixin.qq.com.cn,DIRECT
 # === 垃圾 / DNS / 通用埋点 ===
 IP-CIDR,114.114.114.114/32,REJECT,no-resolve
 IP-CIDR,114.114.115.115/32,REJECT,no-resolve
-DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net.lan,REJECT
-DOMAIN-SUFFIX,adx.ads.heytapmobi.com.lan,REJECT
+DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
+DOMAIN-SUFFIX,adx.ads.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,api.tongjiniao.com,REJECT
 DOMAIN-SUFFIX,dreport.meituan.net,REJECT
 DOMAIN-SUFFIX,catdot.dianping.com,REJECT
